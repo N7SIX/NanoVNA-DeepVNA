@@ -1,5 +1,6 @@
 /*
  * Copyright (c) 2019-2020, Dmitry (DiSlord) dislordlive@gmail.com
+ * Based on TAKAHASHI Tomohiro (TTRFTECH) edy555@gmail.com
  * All rights reserved.
  *
  * This is free software; you can redistribute it and/or modify
@@ -123,7 +124,7 @@ __attribute__((always_inline)) __STATIC_INLINE  int64_t __smlaltt(int64_t acc, i
   } r;
   r.i_rep = acc;
   __asm__ ("smlaltt %[r_lo], %[r_hi], %[x], %[y]"
-    : [r_lo] "+r" (r.s_rep.lo), [r_hi] "+r" (r.s_rep.hi)
-    : [x] "r" (x), [y] "r" (y) : );
+   : [r_lo] "+r" (r.s_rep.lo), [r_hi] "+r" (r.s_rep.hi)
+   : [x] "r" (x), [y] "r" (y) : );
   return r.i_rep;
 }
