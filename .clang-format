@@ -1,156 +1,151 @@
----
-Language:        Cpp
-# BasedOnStyle:  Google
-AccessModifierOffset: -1
-AlignAfterOpenBracket: Align
-AlignConsecutiveAssignments: false
-AlignConsecutiveDeclarations: false
-AlignEscapedNewlines: Left
-AlignOperands:   true
-AlignTrailingComments: true
-AllowAllArgumentsOnNextLine: true
-AllowAllConstructorInitializersOnNextLine: true
-AllowAllParametersOfDeclarationOnNextLine: true
-AllowShortBlocksOnASingleLine: false
-AllowShortCaseLabelsOnASingleLine: false
-AllowShortFunctionsOnASingleLine: All
-AllowShortLambdasOnASingleLine: All
-AllowShortIfStatementsOnASingleLine: WithoutElse
-AllowShortLoopsOnASingleLine: true
-AlwaysBreakAfterDefinitionReturnType: None
-AlwaysBreakAfterReturnType: None
-AlwaysBreakBeforeMultilineStrings: true
-AlwaysBreakTemplateDeclarations: Yes
-BinPackArguments: true
-BinPackParameters: true
-BraceWrapping:   
-  AfterCaseLabel:  false
-  AfterClass:      true
-  AfterControlStatement: false
-  AfterEnum:       false
-  AfterFunction:   true
-  AfterNamespace:  false
-  AfterObjCDeclaration: false
-  AfterStruct:     false
-  AfterUnion:      false
-  AfterExternBlock: false
-  BeforeCatch:     false
-  BeforeElse:      false
-  IndentBraces:    false
-  SplitEmptyFunction: true
-  SplitEmptyRecord: true
-  SplitEmptyNamespace: true
-BreakBeforeBinaryOperators: None
-BreakBeforeBraces: Attach
-BreakBeforeInheritanceComma: false
-BreakInheritanceList: BeforeColon
-BreakBeforeTernaryOperators: true
-BreakConstructorInitializersBeforeComma: false
-BreakConstructorInitializers: BeforeColon
-BreakAfterJavaFieldAnnotations: false
-BreakStringLiterals: true
-ColumnLimit:     90
-CommentPragmas:  '^ IWYU pragma:'
-CompactNamespaces: false
-ConstructorInitializerAllOnOneLineOrOnePerLine: true
-ConstructorInitializerIndentWidth: 4
-ContinuationIndentWidth: 4
-Cpp11BracedListStyle: true
-DerivePointerAlignment: true
-DisableFormat:   false
-ExperimentalAutoDetectBinPacking: false
-FixNamespaceComments: true
-ForEachMacros:   
-  - foreach
-  - Q_FOREACH
-  - BOOST_FOREACH
-IncludeBlocks:   Regroup
-IncludeCategories: 
-  - Regex:           '^<ext/.*\.h>'
-    Priority:        2
-  - Regex:           '^<.*\.h>'
-    Priority:        1
-  - Regex:           '^<.*'
-    Priority:        2
-  - Regex:           '.*'
-    Priority:        3
-IncludeIsMainRegex: '([-_](test|unittest))?$'
-IndentCaseLabels: true
-IndentPPDirectives: None
-IndentWidth:     2
-IndentWrappedFunctionNames: false
-JavaScriptQuotes: Leave
-JavaScriptWrapImports: true
-KeepEmptyLinesAtTheStartOfBlocks: false
-MacroBlockBegin: ''
-MacroBlockEnd:   ''
-MaxEmptyLinesToKeep: 1
-NamespaceIndentation: None
-ObjCBinPackProtocolList: Never
-ObjCBlockIndentWidth: 2
-ObjCSpaceAfterProperty: false
-ObjCSpaceBeforeProtocolList: true
-PenaltyBreakAssignment: 2
-PenaltyBreakBeforeFirstCallParameter: 1
-PenaltyBreakComment: 300
-PenaltyBreakFirstLessLess: 120
-PenaltyBreakString: 1000
-PenaltyBreakTemplateDeclaration: 10
-PenaltyExcessCharacter: 1000000
-PenaltyReturnTypeOnItsOwnLine: 200
-PointerAlignment: Left
-RawStringFormats: 
-  - Language:        Cpp
-    Delimiters:      
-      - cc
-      - CC
-      - cpp
-      - Cpp
-      - CPP
-      - 'c++'
-      - 'C++'
-    CanonicalDelimiter: ''
-    BasedOnStyle:    google
-  - Language:        TextProto
-    Delimiters:      
-      - pb
-      - PB
-      - proto
-      - PROTO
-    EnclosingFunctions: 
-      - EqualsProto
-      - EquivToProto
-      - PARSE_PARTIAL_TEXT_PROTO
-      - PARSE_TEST_PROTO
-      - PARSE_TEXT_PROTO
-      - ParseTextOrDie
-      - ParseTextProtoOrDie
-    CanonicalDelimiter: ''
-    BasedOnStyle:    google
-ReflowComments:  true
-SortIncludes:    true
-SortUsingDeclarations: true
-SpaceAfterCStyleCast: false
-SpaceAfterLogicalNot: false
-SpaceAfterTemplateKeyword: true
-SpaceBeforeAssignmentOperators: true
-SpaceBeforeCpp11BracedList: false
-SpaceBeforeCtorInitializerColon: true
-SpaceBeforeInheritanceColon: true
-SpaceBeforeParens: ControlStatements
-SpaceBeforeRangeBasedForLoopColon: true
-SpaceInEmptyParentheses: false
-SpacesBeforeTrailingComments: 2
-SpacesInAngles:  false
-SpacesInContainerLiterals: true
-SpacesInCStyleCastParentheses: false
-SpacesInParentheses: false
-SpacesInSquareBrackets: false
-Standard:        Auto
-StatementMacros: 
-  - Q_UNUSED
-  - QT_REQUIRE_VERSION
-TabWidth:        4
-UseTab:          Never
-...
-
+  1 | ---
+  2 | Language:        Cpp
+  3 | # BasedOnStyle:  Google
+  4 | AccessModifierOffset: -1
+  5 | AlignAfterOpenBracket: Align
+  6 | AlignAfterOpenBracket: Align
+  7 | AlignConsecutiveAssignments: false
+  8 | AlignConsecutiveDeclarations: false
+  9 | AlignEscapedNewlines: Left
+ 10 | AlignOperands:   true
+ 11 | AlignTrailingComments: true
+ 12 | AllowAllArgumentsOnNextLine: true
+ 13 | AllowAllConstructorInitializersOnNextLine: true
+ 14 | AllowAllParametersOfDeclarationOnNextLine: true
+ 15 | AllowShortBlocksOnASingleLine: false
+ 16 | AllowShortCaseLabelsOnASingleLine: false
+ 17 | AllowShortFunctionsOnASingleLine: All
+ 18 | AllowShortIfStatementsOnASingleLine: WithoutElse
+ 19 | AllowShortLoopsOnASingleLine: true
+ 20 | AlwaysBreakAfterDefinitionReturnType: None
+ 21 | AlwaysBreakAfterReturnType: None
+ 22 | AlwaysBreakBeforeMultilineStrings: true
+ 23 | AlwaysBreakTemplateDeclarations: Yes
+ 24 | BinPackArguments: true
+ 25 | BinPackParameters: true
+ 26 | BraceWrapping:   
+ 27 |   AfterCaseLabel:  false
+ 28 |   AfterClass:      true
+ 29 |   AfterControlStatement: false
+ 30 |   AfterEnum:       false
+ 31 |   AfterFunction:   true
+ 32 |   AfterNamespace:  false
+ 33 |   AfterObjCDeclaration: false
+ 34 |   AfterStruct:     false
+ 35 |   AfterUnion:      false
+ 36 |   AfterExternBlock: false
+ 37 |   BeforeCatch:     false
+ 38 |   BeforeElse:      false
+ 39 |   IndentBraces:    false
+ 40 |   SplitEmptyFunction: true
+ 41 |   SplitEmptyRecord: true
+ 42 |   SplitEmptyNamespace: true
+ 43 | BreakBeforeBinaryOperators: None
+ 44 | BreakBeforeBraces: Attach
+ 45 | BreakBeforeInheritanceComma: false
+ 46 | BreakBeforeTernaryOperators: true
+ 47 | BreakConstructorInitializersBeforeComma: false
+ 48 | BreakConstructorInitializers: BeforeColon
+ 49 | BreakAfterJavaFieldAnnotations: false
+ 50 | BreakStringLiterals: true
+ 51 | ColumnLimit:     90
+ 52 | CommentPragmas:  '^ IWYU pragma:'
+ 53 | CompactNamespaces: false
+ 54 | ConstructorInitializerAllOnOneLineOrOnePerLine: true
+ 55 | ConstructorInitializerIndentWidth: 4
+ 56 | ContinuationIndentWidth: 4
+ 57 | Cpp11BracedListStyle: true
+ 58 | DerivePointerAlignment: true
+ 59 | DisableFormat:   false
+ 60 | ExperimentalAutoDetectBinPacking: false
+ 61 | FixNamespaceComments: true
+ 62 | ForEachMacros:   
+ 65 |   - Q_FOREACH
+ 66 |   - BOOST_FOREACH
+ 67 | IncludeBlocks:   Regroup
+ 68 | IncludeCategories: 
+ 69 |   - Regex:           '^<ext/.*\.h>'
+ 70 |     Priority:        2
+ 71 |   - Regex:           '^<.*\.h>'
+ 72 |     Priority:        1
+ 73 |   - Regex:           '^<.*'
+ 74 |     Priority:        2
+ 75 |   - Regex:           '^<.*'
+ 76 |     Priority:        2
+ 77 | IncludeIsMainRegex: '([-_](test|unittest))?$'
+ 78 | IndentCaseLabels: true
+ 79 | IndentPPDirectives: None
+ 80 | IndentWidth:     2
+ 81 | IndentWrappedFunctionNames: false
+ 82 | JavaScriptQuotes: Leave
+ 83 | JavaScriptWrapImports: true
+ 84 | KeepEmptyLinesAtTheStartOfBlocks: false
+ 85 | MacroBlockBegin: ''
+ 86 | MacroBlockEnd:   ''
+ 87 | MaxEmptyLinesToKeep: 1
+ 88 | NamespaceIndentation: None
+ 89 | ObjCBinPackProtocolList: Never
+ 90 | ObjCBlockIndentWidth: 2
+ 91 | ObjCSpaceAfterProperty: false
+ 92 | ObjCSpaceBeforeProtocolList: true
+ 93 | PenaltyBreakAssignment: 2
+ 94 | PenaltyBreakBeforeFirstCallParameter: 1
+ 95 | PenaltyBreakComment: 300
+ 96 | PenaltyBreakFirstLessLess: 120
+ 97 | PenaltyBreakString: 1000
+ 98 | PenaltyBreakTemplateDeclaration: 10
+ 99 | PenaltyExcessCharacter: 1000000
+100 | PenaltyReturnTypeOnItsOwnLine: 200
+101 | PointerAlignment: Left
+102 | RawStringFormats: 
+103 |   - Language:        Cpp
+104 |     Delimiters:      
+105 |       - cc
+106 |       - CC
+107 |       - cpp
+108 |       - Cpp
+109 |       - CPP
+110 |       - 'c++'
+111 |       - 'C++'
+112 |     CanonicalDelimiter: ''
+115 |     BasedOnStyle:    google
+116 |   - Language:        TextProto
+117 |     Delimiters:      
+118 |       - pb
+119 |       - PB
+120 |       - proto
+121 |       - PROTO
+122 |     EnclosingFunctions: 
+123 |       - EqualsProto
+124 |       - EquivToProto
+125 |       - PARSE_PARTIAL_TEXT_PROTO
+126 |       - PARSE_TEST_PROTO
+127 |       - PARSE_TEXT_PROTO
+128 |       - ParseTextOrDie
+129 |       - ParseTextProtoOrDie
+130 |     CanonicalDelimiter: ''
+131 | ReflowComments:  true
+132 | SortIncludes:    true
+133 | SortUsingDeclarations: true
+134 | SpaceAfterCStyleCast: false
+135 | SpaceAfterLogicalNot: false
+136 | SpaceAfterTemplateKeyword: true
+137 | SpaceBeforeAssignmentOperators: true
+138 | SpaceBeforeCpp11BracedList: false
+139 | SpaceBeforeCtorInitializerColon: true
+140 | SpaceBeforeInheritanceColon: true
+141 | SpaceBeforeParens: ControlStatements
+142 | SpaceBeforeRangeBasedForLoopColon: true
+143 | SpaceInEmptyParentheses: false
+144 | SpacesBeforeTrailingComments: 2
+145 | SpacesInAngles:  false
+146 | SpacesInContainerLiterals: true
+147 | SpacesInCStyleCastParentheses: false
+148 | SpacesInParentheses: false
+149 | SpacesInSquareBrackets: false
+150 | Standard:        Auto
+151 | StatementMacros: 
+152 |   - Q_UNUSED
+153 |   - QT_REQUIRE_VERSION
+154 | TabWidth:        4
+155 | UseTab:          Never
