@@ -18,6 +18,7 @@
  * the Free Software Foundation, Inc., 51 Franklin Street,
  * Boston, MA 02110-1301, USA.
  */
+
 #include <stdint.h>
 #include <stdbool.h>
 #include "hal.h"
@@ -97,8 +98,6 @@ float my_atof(const char *p) {
     else if (*p == 'u') exp = -6; // micro
     else if (*p == 'n') exp = -9; // nano
     else if (*p == 'p') exp =-12; // pico
-    if (exp > 0) do {x*= 1e+1f;} while (--exp);
-    if (exp < 0) do {x*= 1e-1f;} while (++exp);
   }
   return neg ? -x : x;
 }
