@@ -1,21 +1,17 @@
-/* DMA channels support */
-#define I2S_DMA_RX                             DMA1_Channel4              // DMA1 channel 4 use for I2S rx
+/* EXT interrupt support */
+#if HAL_USE_EXT == FALSE
+#define EXT_MODE_GPIO_OFF             4
+#define EXT_MODE_GPIO_MASK         (0xF<<EXT_MODE_GPIO_OFF)
+#define EXT_MODE_GPIOA             (  0<<EXT_MODE_GPIO_OFF)
+#define EXT_MODE_GPIOB             (  1<<EXT_MODE_GPIO_OFF)
+#define EXT_MODE_GPIOC             (  2<<EXT_MODE_GPIO_OFF)
 
-// Interrupt handler for DMA
-extern void i2s_lld_serve_rx_interrupt(uint32_t flags);//#define DMA1_CH1_HANDLER_FUNC
-//#define DMA1_CH2_HANDLER_FUNC
-//#define DMA1_CH3_HANDLER_FUNC
-#define DMA1_CH4_HANDLER_FUNC                  i2s_lld_serve_rx_interrupt//#define DMA1_CH5_HANDLER_FUNC
-//#define DMA1_CH6_HANDLER_FUNC
-//#define DMA1_CH7_HANDLER_FUNC
+#define EXT_CH_MODE_EDGES_MASK      3U
+#define EXT_CH_MODE_DISABLED        0U
+#define EXT_CH_MODE_RISING_EDGE     1U
+#define EXT_CH_MODE_FALLING_EDGE    2U
+#define EXT_CH_MODE_BOTH_EDGES      3U
 
-#define dmaChannelSetMemory(ch, addr)          {(ch)->CMAR = (uint32_t)(addr);}
-#define dmaChannelSetPeripheral(ch, addr)      {(ch)->CPAR = (uint32_t)(addr);}
-#define dmaChannelSetTransactionSize(ch, size) {(ch)->CNDTR= (uint32_t)(size);}
-#define dmaChannelGetTransactionSize(ch)       ((ch)->CNDTR)
-#define dmaChannelSetMode(ch, mode)            {(ch)->CCR  = (uint32_t)(mode);}
-#define dmaChannelEnable(ch)                   {(ch)->CCR |= STM32_DMA_CR_EN;}
-#define dmaChannelDisable(ch)                  {(ch)->CCR &=~STM32_DMA_CR_EN;}
-#define dmaChannelWaitCompletion(ch)           {while ((ch)->CNDTR > 0); (ch)->CCR = 0;}
-
-#define STM32_DMA_CR_BYTE       (STM32_DMA_CR_PSIZE_BYTE | STM32_DMA_CR_MSIZE_BYTE)
+void extStart(void);
+void ext_channel_enable(uint16_t channel, uint16_t mode);
+#endif
